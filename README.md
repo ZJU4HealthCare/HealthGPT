@@ -164,9 +164,9 @@ The HealthGPT architecture integrates **hierarchical visual perception** and **H
 
 For complete model details, setup, and inference instructions, please refer to [HealthGPT/README.md](./HealthGPT/README.md).
 
-## 📚 Citation
+## 📚 4. Citation
 
-If you found this work useful, please consider giving this repository a star and citing our paper as follows:
+Please cite the resources relevant to your work.
 
 ```bibtex
 @misc{lin2025healthgptmedicallargevisionlanguage,
@@ -177,6 +177,13 @@ If you found this work useful, please consider giving this repository a star and
       archivePrefix={arXiv},
       primaryClass={cs.CV},
       url={https://arxiv.org/abs/2502.09838}, 
+}
+@misc{zju4healthcare2026healthgptpro,
+      author={{ZJU4HealthCare}},
+      title={{HealthGPT-Pro}: A High-Performance Multimodal Large Language Model for Medical Understanding and Analysis},
+      year={2026},
+      howpublished={Project website},
+      url={https://lin-tianwei.github.io/healthgpt-pro.github.io/}
 }
 ```
 
